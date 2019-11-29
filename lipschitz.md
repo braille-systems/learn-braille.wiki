@@ -7,7 +7,9 @@
 # Липшицевость градиента перцептрона
 <img src="https://latex.codecogs.com/svg.latex?\Large&space;\sphericalangle{W}\in\mathds{R}^{n+1},x\in\mathds{R}^n" title="formula1" /> <br>
 <img src="https://latex.codecogs.com/svg.latex?\Large&space;h_W(x)=heaviside(W\cdot{(1,x^T)})" title="formula2" /> <br>
+Функция стоимости: <br>
 <img src="https://latex.codecogs.com/svg.latex?\Large&space;J(W|\{(x_i,y_i)\})=\frac{1}{2\cdot{train\_size}}\sum_{i=1}^{train\_size}{(W\cdot(1,x_i^T)-y_i)^2}" title="formula3" /> <br>
+Компоненты градиента: <br>
 <img src="https://latex.codecogs.com/svg.latex?\Large&space;\frac{\partial{J}}{\partial{W_j}}=\frac{\sum_{i}{(W\cdot(1,x_i^T)-y_i)_j\cdot{x_{ij}}}}{train\_size}" title="formula4" /> <br>
 Это усреднённое значение. Вклад одного тренировочного экземпляра <br>
 <img src="https://latex.codecogs.com/svg.latex?\Large&space;\frac{\partial{J_i}}{\partial{W_j}}=(W\cdot(1,x_i^T)-y_i)_j\cdot{x_{ij}}" title="formula5" /> <br>
