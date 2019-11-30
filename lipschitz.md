@@ -13,4 +13,5 @@
 <img src="https://latex.codecogs.com/svg.latex?\Large&space;\frac{\partial{J}}{\partial{W_j}}=\frac{\sum_{i}{(W\cdot(1,x_i^T)-y_i)_j\cdot{x_{ij}}}}{train\_size}" title="formula4" /> <br>
 Это усреднённое значение. Вклад одного тренировочного экземпляра <br>
 <img src="https://latex.codecogs.com/svg.latex?\Large&space;\frac{\partial{J_i}}{\partial{W_j}}=(W\cdot(1,x_i^T)-y_i)_j\cdot{x_{ij}}" title="formula5" /> <br>
-Докажем липшицевость этой функции. Её производная <img src="https://latex.codecogs.com/svg.latex?\Large&space;\frac{\partial^2{J_i}}{\partial{W_j^2}}=W\cdot(1,x_i^T)_j\cdot{x_{ij}}" title="formula6" /> непрерывно дифференцируема во всём пространстве параметров. Следовательно, она удовлетворяет условию Липшица с константой ..., поэтому в качестве константы Липшица для полной функции стоимости подходит максимум ... <br>
+Докажем липшицевость этой функции. Её производная <img src="https://latex.codecogs.com/svg.latex?\Large&space;\frac{\partial^2{J_i}}{\partial{W_j^2}}=(W\cdot(1,x_i^T))_j\cdot{x_{ij}}=W_jx_{ij}^2" title="formula6" /> непрерыва во всём пространстве параметров. <br>
+...
