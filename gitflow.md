@@ -20,3 +20,4 @@ git merge dev
 git push
 # оформить pull request на GitHub
 ```
+Если хочется углубиться в материал, см. [статью](https://habr.com/ru/post/106912/)
