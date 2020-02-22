@@ -25,7 +25,7 @@ git status
 ```
 Наконец, когда убедились, что всё готово - коммит:
 ```
-git commit -m "#0.0: add lyrics about sahara, etc"
+git commit -m "#0.0 add lyrics about sahara, etc"
 ```
 Можно (и даже желательно) тут же выгрузить изменения на удалённый сервер:
 ```
@@ -36,7 +36,7 @@ git push
 git checkout dev_sandbox
 git pull
 git checkout feature/sahara
-git merge develop
+git merge dev_sandbox
 ```
 Если в `dev_sandbox` и нашей ветке были изменены одинаковые файлы, может возникнуть *merge conflict*. Эту ситуацию мы не рассматриваем. <br>
 После вливания выгружаем изменения на удалённый сервер:
