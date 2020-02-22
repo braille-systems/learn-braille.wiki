@@ -13,7 +13,7 @@ git checkout feature/sahara
 Т. о. мы узнали, что нового в удалённом репозитории; скачали нужную ветку;
 перешли в неё. <br>
 После этого надо внести необходимые изменения. Пусть мы добавили файлы
-`sahara/sahara.txt`, `sahara/amazonka.txt`, `sahara/giraffe.txt` и изменили файл `CONTRIBUTING.ru.md`. Сначала проверим статус:
+`sahara/sahara.txt`, `sahara/amazonka.txt`, `sahara/giraffe.txt` и изменили файл `CONTRIBUTING.md`. Сначала проверим статус:
 ```
 git status
 git diff
@@ -61,11 +61,11 @@ git add .
 или третий вариант:
 ```
 git add --all
-git reset HEAD CONTRIBUTING.ru.md
+git reset HEAD CONTRIBUTING.md
 ```
-Если же мы решили вообще вернуть `CONTRIBUTING.ru.md` в состояние последнего коммита, вводим
+Если же мы решили вообще вернуть `CONTRIBUTING.md` в состояние последнего коммита, вводим
 ```
-git checkout HEAD CONTRIBUTING.ru.md
+git checkout HEAD CONTRIBUTING.md
 ```
 Будьте аккуратны с командой `checkout`. Если её вызвать, передав в виде аргумента имя папки или файла, она удаляет все внесённые туда изменения. <br> Команда `git checkout dev` (т. е. с аргументом - именем ветки) не удаляет файлы.
 
