@@ -49,13 +49,13 @@
 
 <img src="https://user-images.githubusercontent.com/23435506/80017985-0d5c9980-84de-11ea-878b-b9958dd87c8b.png" height="280"><br>
 ##  Мелкие планы
-- изменить порядок озвучки точек в шеститочии. Если сейчас переходить от точки к точке жестом перехода TalkBack, то фокус переключается так: точка 1, 4, 2, 5, 3, 6 ([см. видео](https://drive.google.com/open?id=1-tR91BSLJgaAgo2_HD8_hmliY9bx5Eg6))
-- исправить заползание текста в теоретическом курсе под боковые кнопки на экранах 4"-5". Предлагается использовать guidelines.
 
-<img src="https://user-images.githubusercontent.com/23435506/80099028-7859af00-8576-11ea-9e1d-59b2ec71d5c6.jpg" height="150"><br>
+<img src="https://user-images.githubusercontent.com/23435506/80099028-7859af00-8576-11ea-9e1d-59b2ec71d5c6.jpg" height="250"><br>
+- исправить заползание текста в теоретическом курсе под боковые кнопки на экранах 4"-5". Предлагается использовать [Constraint Layout Guidelines](https://constraintlayout.com/basics/guidelines.html) для задания ширины кнопок.
+- изменить порядок озвучки точек в шеститочии. Если сейчас переходить от точки к точке жестом перехода TalkBack, то фокус переключается так: точка 1, 4, 2, 5, 3, 6 ([см. видео](https://drive.google.com/open?id=1-tR91BSLJgaAgo2_HD8_hmliY9bx5Eg6))
 - в практике после использования подсказки не засчитывать балл, даже если затем введено верно
 - под вопросом: в шеститочии (как при вводе, так и при выводе) показывать номера точек. Пример:
-<img src="https://user-images.githubusercontent.com/23435506/80021219-db016b00-84e2-11ea-805a-3cb5a2f4f3cf.JPG" height="280"><br>
+<img src="https://user-images.githubusercontent.com/23435506/80021219-db016b00-84e2-11ea-805a-3cb5a2f4f3cf.JPG" height="150"><br>
 ### Результаты замечаний стейкхолдеров
 *источник: [карточка в TasksFactory](https://trello.com/c/NWNzAYKL/152-%D0%B7%D0%B0%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D1%8F-%D1%81%D1%82%D0%B5%D0%B9%D0%BA%D1%85%D0%BE%D0%BB%D0%B4%D0%B5%D1%80%D0%BE%D0%B2)*
 1. По нажатию "сканировать QR-код" при переходе в PlayMarket: всплывающее сообщение "ошибка, попытайтесь ещё раз" - надо бы исправить, скажем, на "приложение не установлено, перенаправляем Вас в Google Play"
