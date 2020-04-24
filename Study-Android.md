@@ -7,3 +7,4 @@
 - https://github.com/android10/Android-CleanArchitecture-Kotlin
 - https://github.com/google-developer-training/android-kotlin-fundamentals-starter-apps
 - https://github.com/google-developer-training/android-kotlin-fundamentals-apps
+- https://fernandocejas.com/2018/05/07/architecting-android-reloaded/
