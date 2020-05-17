@@ -10,3 +10,4 @@
  Из-за затруднений в передвижении, а в последние месяцы также из-за вынужденной изоляции в условиях эпидемии, незрячим необходимы средства для обучения и повторения в домашних условиях.
 </details>
 
+<img src="https://user-images.githubusercontent.com/23435506/82153436-14be5b00-9870-11ea-9af3-b3a32c1a0b24.jpg" height="280">   <img src="https://user-images.githubusercontent.com/23435506/82153427-125c0100-9870-11ea-9e96-ea3174ad0a3b.jpg" height="280">  <img src="https://user-images.githubusercontent.com/23435506/82153429-138d2e00-9870-11ea-99f9-4e2477540321.jpg" height="280">   <img src="https://user-images.githubusercontent.com/23435506/82153430-1425c480-9870-11ea-8fac-64ac540d84b7.jpg" height="280">
