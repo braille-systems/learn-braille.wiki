@@ -1,1 +1,12 @@
-[Look for table here](https://drive.google.com/open?id=1uCZZJA4Mcz2iE4vYP9USyIsAs3dVlmcg)
+|Название|Идея|Описание|Ссылки|Комментарий|
+|--------|----|--------|------|-----------|
+|[Read for the Blind](https://apps.apple.com/us/app/read-for-the-blind/id705499163)| Создание книг для слепых |Приложение для зрячих, которое дает возможность создать аудиокнигу из любого фрагмента текста|[Google Play](https://play.google.com/store/apps/details?id=com.samsung.blind&hl=en_US)||
+|[Audible audiobooks & originals](https://apps.apple.com/us/app/audible-audiobooks-originals/id379693831)|Библиотека аудиокниг, адаптированная для незрячих|Библиотека аудиокниг, предназначенная для широкой аудитории, но совместимая с программами экранного чтения||[Сайт со списком приложений, доступных для незрячих](https://www.iaccessibility.com/apps/blind)|
+|[BARD Mobile](https://apps.apple.com/us/app/bard-mobile/id705229586)|Клиент сайта National Library Service for the Blind and Print Disabled|Приложение для незрячих с простым интерфейсом для доступа к специализированной библиотеке для незрячих и озвучке книг|[Google Play](https://play.google.com/store/apps/details?id=gov.loc.nls.dtb)|[Подробная информация](https://www.loc.gov/nls/about/services/braille-audio-reading-download-bard/)|
+|Тифлофлешплеер|Устройство, позволяющее воспроизводить книги для слепых и слабовидящих|Можно попробовать написать приложение для оптимизации скачивания и хранения книг для  тифлофлешплееров|[Подробная информация](https://www.vos.org.ru/index.php?option=com_content&view=article&id=2618:mat-journal-our-life-2010-07-02&catid=254&Itemid=176)||
+|[AU Books](https://au-books.com/)|Библиотека аудиокниг для незрячих слушателей на русском языке|Возможно сотрудничество с сайтом по созданию клиента для Android и IOS|||
+|[HomerPlayer](https://msimonides.github.io/homerplayer/)|Плеер аудиокниг|Плеер с понятным незрячим интерфейсом, большими кнопками и реакцией на повороты устройства|[Описание приложения](https://assistivetechnologyblog.com/2015/08/simple-audiobook-player-for-seniors-and.html)||
+|Декодер шрифта Брайля|Распознавание шрифта Брайля|Перевод текста из шрифта Брайля в обычный текст и наоборот: ввод вручную или скан фотографии; можно создать файл данных, выгруженных с тренажера Брайля, для которого программа автоматически будет делать перевод||[Аналог](https://elitagroup.ru/pages/prod-DBT.php)|
+|[av3715PocketReader](https://play.google.com/store/apps/details?id=com.av3715.player)|Библиотека аудиокниг с клиентом для незрячих|LKF - формат аудиокниг для незрячих, клиент для его прослушивания||| 
+
+[Список приложений для незрячих](https://specialviewportal.ru/articles/post501): 40 приложений из различных сфер жизни, облегчающих жизнь незрячим.
