@@ -3,9 +3,17 @@
 Описан процесс для приложения "Азбука Брайля". Для нового приложения надо создавать новый ключ.
 1. Загрузить к себе в компьютер файл с ключом `learn_braille_v0.6.0.jks`, ссылку на который дал Валера
 1. Android Studio -> Build -> Generage signed bundle/APK
-1. В открывшемся окошке из Bundle и APK выбрать APK -> Next
-1. Key store path: указать путь к ключу; Key store password, key password один и тот же, тот, который сказал Валера; key alias: key2 -> Next
-1. В последнем, третьем окошке поставить в поле Signature Versions обе галочки (V1, V2) и нажать Next
+1. Выбрать Android App Bundle -> Next
+1. Поставить галочку "export encrypted key for enrolling published apps in Google Play App Signing"
+4. Key store path: указать путь к ключу; Key store password, key password один и тот же, тот, который сказал Валера; key alias: key2 -> Next
+5. Build Variants: debug, release -> Finish
+
+---
+**Ниже - устаревший вариант: создание APK**. Сейчас в Google Play можно только AAB, APK нельзя!
+
+3. В открывшемся окошке из Bundle и APK выбрать APK -> Next
+4. Key store path: указать путь к ключу; Key store password, key password один и тот же, тот, который сказал Валера; key alias: key2 -> Next
+5. В последнем, третьем окошке поставить в поле Signature Versions обе галочки (V1, V2) и нажать Next
 
 Теперь надо выложить в Google Play.
 1. Заходим в https://play.google.com/apps/publish, логин braillesystems@yandex.com, пароль знают Андрей, Валера и Алёша
